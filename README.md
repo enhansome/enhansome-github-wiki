@@ -15,19 +15,19 @@ Every repository on [GitHub.com](https://github.com/) comes equipped with a sect
 
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:
 
-* [google/guava](https://github.com/google/guava/wiki) ⭐ 51,930 | 🐛 778 | 🌐 Java | 📅 2026-11-28
-* [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet/wiki) ⭐ 43,370 | 🐛 60 | 🌐 Rust | 📅 2026-11-28
-* [Netflix/Hystrix](https://github.com/Netflix/Hystrix/wiki) ⭐ 24,473 | 🐛 58 | 🌐 Java | 📅 2025-12-17
-* [facebook/hhvm](https://github.com/facebook/hhvm/wiki) ⭐ 18,688 | 🐛 564 | 🌐 C++ | 📅 2026-11-28
-* [apple/foundationdb](https://github.com/apple/foundationdb/wiki) ⭐ 16,879 | 🐛 894 | 🌐 C++ | 📅 2026-11-28
-* [JustArchiNET/ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm/wiki) ⭐ 13,849 | 🐛 1 | 🌐 C# | 📅 2026-11-27
-* [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/wiki) ⭐ 6,987 | 🐛 1,023 | 🌐 Python | 📅 2026-11-28
+* [google/guava](https://github.com/google/guava/wiki) ⭐ 51,932 | 🐛 778 | 🌐 Java | 📅 2026-11-28
+* [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet/wiki) ⭐ 43,393 | 🐛 60 | 🌐 Rust | 📅 2026-11-28
+* [Netflix/Hystrix](https://github.com/Netflix/Hystrix/wiki) ⭐ 24,475 | 🐛 58 | 🌐 Java | 📅 2025-12-17
+* [facebook/hhvm](https://github.com/facebook/hhvm/wiki) ⭐ 18,690 | 🐛 564 | 🌐 C++ | 📅 2026-11-29
+* [apple/foundationdb](https://github.com/apple/foundationdb/wiki) ⭐ 16,881 | 🐛 897 | 🌐 C++ | 📅 2026-11-29
+* [JustArchiNET/ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm/wiki) ⭐ 13,852 | 🐛 0 | 🌐 C# | 📅 2026-11-29
+* [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/wiki) ⭐ 6,989 | 🐛 1,032 | 🌐 Python | 📅 2026-11-29
 * [guard/guard](https://github.com/guard/guard/wiki/Guard-2.10.3-exits-when-Guardfile-is-changed) ⭐ 6,423 | 🐛 67 | 🌐 Ruby | 📅 2026-11-17
-* [thinkaurelius/titan](https://github.com/thinkaurelius/titan/wiki) ⭐ 5,219 | 🐛 181 | 🌐 Java | 📅 2022-10-19
-* [uber/NullAway](https://github.com/uber/NullAway/wiki) ⭐ 4,138 | 🐛 199 | 🌐 Java | 📅 2026-11-28
+* [thinkaurelius/titan](https://github.com/thinkaurelius/titan/wiki) ⭐ 5,220 | 🐛 181 | 🌐 Java | 📅 2022-10-19
+* [uber/NullAway](https://github.com/uber/NullAway/wiki) ⭐ 4,139 | 🐛 208 | 🌐 Java | 📅 2026-11-29
 * [AWS/aws-parallelcluster](https://github.com/aws/aws-parallelcluster/wiki) ⭐ 886 | 🐛 174 | 🌐 Python | 📅 2026-11-25
-* [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti/wiki) ⭐ 413 | 🐛 122 | 🌐 TypeScript | 📅 2026-11-27
-* [Isthimius/Gondwana](https://github.com/Isthimius/Gondwana/wiki) ⭐ 21 | 🐛 18 | 🌐 C# | 📅 2026-11-28
+* [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti/wiki) ⭐ 413 | 🐛 121 | 🌐 TypeScript | 📅 2026-11-27
+* [Isthimius/Gondwana](https://github.com/Isthimius/Gondwana/wiki) ⭐ 21 | 🐛 18 | 🌐 C# | 📅 2026-11-29
 
 ## Useful links with tips & tricks
 
@@ -73,8 +73,8 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 
 ## Popular AI Tools
 
-* [OpenDeepWiki](https://github.com/AIDotNet/OpenDeepWiki) ⭐ 3,676 | 🐛 20 | 🌐 C# | 📅 2026-10-23
-* [RepoWiki](https://github.com/he-yufeng/RepoWiki) ⭐ 312 | 🐛 2 | 🌐 Python | 📅 2026-11-28
+* [OpenDeepWiki](https://github.com/AIDotNet/OpenDeepWiki) ⭐ 3,677 | 🐛 20 | 🌐 C# | 📅 2026-10-23
+* [RepoWiki](https://github.com/he-yufeng/RepoWiki) ⭐ 314 | 🐛 2 | 🌐 Python | 📅 2026-11-29
 * [Github Wiki Generator](https://github.com/Satttoshi/github-wiki-generator) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2023-07-14
 * [Github Wiki Generator](https://github.com/Samyc2002/GithubWikiGenerator) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-06-19
 * [CodeWiki (Google)](https://codewiki.google/)
@@ -87,4 +87,4 @@ Contributions are very welcome! Please read the [contribution guideline](contrib
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
